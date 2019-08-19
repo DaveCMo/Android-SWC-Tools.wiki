@@ -1,3 +1,7 @@
 # How to add your player account to the SWC Tools App.
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/8rPACDDEWhg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+To use SWC Tools you need your player account details - the playerId and playerSecret.
+
+The legend that is Agent Simr has created this awesome video on how to obtain these - take a look at it here: https://youtu.be/8rPACDDEWhg
+
+![](https://drive.google.com/open?id=10RAvBHqxTMl2dXBt1vs1_OMRAFpyJlti)
